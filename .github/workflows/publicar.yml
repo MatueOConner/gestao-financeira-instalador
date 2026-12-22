@@ -1,0 +1,31 @@
+name: Publicar versão
+on:
+  push:
+    branches: [main]
+    paths: [versao.json]
+permissions:
+  contents: write
+concurrency: publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Juntar, conferir e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          V=$(jq -r .versao versao.json); ARQ=$(jq -r .arquivo versao.json)
+          [[ "$V" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          cat partes/* > "$ARQ"
+          [ "$(stat -c %s "$ARQ")" = "$(jq -r .tamanho versao.json)" ]
+          echo "$(jq -r .sha512 versao.json)  $ARQ" | sha512sum -c
+          jq -r .novidades versao.json > novidades.txt
+          # primeiro como rascunho: só fica visível depois que os dois arquivos subirem inteiros
+          gh release create "v$V" "$ARQ" versao.json --draft --title "Programa $V" --notes-file novidades.txt --target "$GITHUB_SHA"
+          gh release edit "v$V" --draft=false --latest
+      - name: Tirar as partes do repositório
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -rq partes; git commit -qm "chore: versão publicada, partes removidas"; git push
