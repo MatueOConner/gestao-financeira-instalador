@@ -1,7 +1,7 @@
 {
-  "versao": "2.2.0",
+  "versao": "2.3.0",
   "arquivo": "Instalar-Gestao-Financeira.exe",
-  "tamanho": 142723837,
-  "sha512": "74bbdd01622adec4a62332293b31242f16af54733063ced578c9bd5c2e672fc6ffc1a192808ea423a9e1b898d691e1028234bac59fdbe1b35c0c614ea1e2afba",
-  "novidades": "Botão Atualizar: as próximas versões chegam com um clique."
+  "tamanho": 142730650,
+  "sha512": "6f6a02e862edba125cee3c8a761ddab1571549811cbb63d54ac700ade750d5b6999dbef96c4ba48822a391121304a9902a2ace51d5522c724e27fc15cef80f7a",
+  "novidades": "Backup por conta (menu Backup) e termos de uso."
 }
