@@ -1,7 +1,7 @@
 {
-  "versao": "2.3.0",
+  "versao": "2.4.0",
   "arquivo": "Instalar-Gestao-Financeira.exe",
-  "tamanho": 142730650,
-  "sha512": "6f6a02e862edba125cee3c8a761ddab1571549811cbb63d54ac700ade750d5b6999dbef96c4ba48822a391121304a9902a2ace51d5522c724e27fc15cef80f7a",
-  "novidades": "Backup por conta (menu Backup) e termos de uso."
+  "tamanho": 142730809,
+  "sha512": "5de11b91857736e6605e8a4734bca50360fb07f326776e9be5f01a7fc641a8ae49fbaa25692925766758bb6566dc250877270ea74e8dce1c8178045181ce9913",
+  "novidades": "O programa parado não acorda mais o banco online, para gastar menos."
 }
