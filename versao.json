@@ -1,7 +1,7 @@
 {
-  "versao": "2.4.0",
+  "versao": "2.5.0",
   "arquivo": "Instalar-Gestao-Financeira.exe",
-  "tamanho": 142730809,
-  "sha512": "5de11b91857736e6605e8a4734bca50360fb07f326776e9be5f01a7fc641a8ae49fbaa25692925766758bb6566dc250877270ea74e8dce1c8178045181ce9913",
-  "novidades": "O programa parado não acorda mais o banco online, para gastar menos."
+  "tamanho": 142731098,
+  "sha512": "c4638bcdea385c47dee62c09b62a99fffeb09cef345067f2b25fea5605af84b9cc1b6f629cb2e31efc8819f39b4dd4f8f0ff5efc3f1fafb0e97a51d42b47ca94",
+  "novidades": "O login fica salvo: não precisa mais digitar e-mail e senha ao abrir."
 }
